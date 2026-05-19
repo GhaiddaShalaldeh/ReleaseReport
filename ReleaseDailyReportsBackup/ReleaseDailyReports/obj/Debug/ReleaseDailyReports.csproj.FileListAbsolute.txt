@@ -1,0 +1,39 @@
+C:\Users\suhaib.hamdan\source\repos\ReleaseDailyReports\ReleaseDailyReports\bin\Debug\ReleaseDailyReports.exe.config
+C:\Users\suhaib.hamdan\source\repos\ReleaseDailyReports\ReleaseDailyReports\bin\Debug\ReleaseDailyReports.exe
+C:\Users\suhaib.hamdan\source\repos\ReleaseDailyReports\ReleaseDailyReports\bin\Debug\ReleaseDailyReports.pdb
+C:\Users\suhaib.hamdan\source\repos\ReleaseDailyReports\ReleaseDailyReports\obj\Debug\ReleaseDailyReports.csproj.AssemblyReference.cache
+C:\Users\suhaib.hamdan\source\repos\ReleaseDailyReports\ReleaseDailyReports\obj\Debug\ReleaseDailyReports.csproj.SuggestedBindingRedirects.cache
+C:\Users\suhaib.hamdan\source\repos\ReleaseDailyReports\ReleaseDailyReports\obj\Debug\ReleaseDailyReports.csproj.CoreCompileInputs.cache
+C:\Users\suhaib.hamdan\source\repos\ReleaseDailyReports\ReleaseDailyReports\obj\Debug\ReleaseDailyReports.exe
+C:\Users\suhaib.hamdan\source\repos\ReleaseDailyReports\ReleaseDailyReports\obj\Debug\ReleaseDailyReports.pdb
+D:\تخليص جديد\ReleaseDailyReports\ReleaseDailyReports\bin\Debug\ReleaseDailyReports.exe.config
+D:\تخليص جديد\ReleaseDailyReports\ReleaseDailyReports\bin\Debug\ReleaseDailyReports.exe
+D:\تخليص جديد\ReleaseDailyReports\ReleaseDailyReports\bin\Debug\ReleaseDailyReports.pdb
+D:\تخليص جديد\ReleaseDailyReports\ReleaseDailyReports\obj\Debug\ReleaseDailyReports.csproj.AssemblyReference.cache
+D:\تخليص جديد\ReleaseDailyReports\ReleaseDailyReports\obj\Debug\ReleaseDailyReports.csproj.SuggestedBindingRedirects.cache
+D:\تخليص جديد\ReleaseDailyReports\ReleaseDailyReports\obj\Debug\ReleaseDailyReports.csproj.CoreCompileInputs.cache
+D:\تخليص جديد\ReleaseDailyReports\ReleaseDailyReports\obj\Debug\ReleaseDailyReports.exe
+D:\تخليص جديد\ReleaseDailyReports\ReleaseDailyReports\obj\Debug\ReleaseDailyReports.pdb
+D:\تخليص جديد\ReleaseDailyReportsBackup\ReleaseDailyReports\bin\Debug\ReleaseDailyReports.exe.config
+D:\تخليص جديد\ReleaseDailyReportsBackup\ReleaseDailyReports\bin\Debug\ReleaseDailyReports.exe
+D:\تخليص جديد\ReleaseDailyReportsBackup\ReleaseDailyReports\bin\Debug\ReleaseDailyReports.pdb
+D:\تخليص جديد\ReleaseDailyReportsBackup\ReleaseDailyReports\obj\Debug\ReleaseDailyReports.csproj.AssemblyReference.cache
+D:\تخليص جديد\ReleaseDailyReportsBackup\ReleaseDailyReports\obj\Debug\ReleaseDailyReports.csproj.SuggestedBindingRedirects.cache
+D:\تخليص جديد\ReleaseDailyReportsBackup\ReleaseDailyReports\obj\Debug\ReleaseDailyReports.csproj.CoreCompileInputs.cache
+D:\تخليص جديد\ReleaseDailyReportsBackup\ReleaseDailyReports\obj\Debug\ReleaseDailyReports.exe
+D:\تخليص جديد\ReleaseDailyReportsBackup\ReleaseDailyReports\obj\Debug\ReleaseDailyReports.pdb
+D:\تخليص جديد\ReleaseReports\ReleaseDailyReportsBackup\ReleaseDailyReports\bin\Debug\ReleaseDailyReports.exe.config
+D:\تخليص جديد\ReleaseReports\ReleaseDailyReportsBackup\ReleaseDailyReports\bin\Debug\ReleaseDailyReports.exe
+D:\تخليص جديد\ReleaseReports\ReleaseDailyReportsBackup\ReleaseDailyReports\bin\Debug\ReleaseDailyReports.pdb
+D:\تخليص جديد\ReleaseReports\ReleaseDailyReportsBackup\ReleaseDailyReports\obj\Debug\ReleaseDailyReports.csproj.AssemblyReference.cache
+D:\تخليص جديد\ReleaseReports\ReleaseDailyReportsBackup\ReleaseDailyReports\obj\Debug\ReleaseDailyReports.csproj.SuggestedBindingRedirects.cache
+D:\تخليص جديد\ReleaseReports\ReleaseDailyReportsBackup\ReleaseDailyReports\obj\Debug\ReleaseDailyReports.csproj.CoreCompileInputs.cache
+D:\تخليص جديد\ReleaseReports\ReleaseDailyReportsBackup\ReleaseDailyReports\obj\Debug\ReleaseDailyReports.exe
+D:\تخليص جديد\ReleaseReports\ReleaseDailyReportsBackup\ReleaseDailyReports\obj\Debug\ReleaseDailyReports.pdb
+D:\Ghaida_All\AIB_LastVersion\IMAL14HELPPING\AIBTaskSechdulars\ReleaseReports\ReleaseDailyReportsBackup\ReleaseDailyReports\bin\Debug\ReleaseDailyReports.exe.config
+D:\Ghaida_All\AIB_LastVersion\IMAL14HELPPING\AIBTaskSechdulars\ReleaseReports\ReleaseDailyReportsBackup\ReleaseDailyReports\bin\Debug\ReleaseDailyReports.exe
+D:\Ghaida_All\AIB_LastVersion\IMAL14HELPPING\AIBTaskSechdulars\ReleaseReports\ReleaseDailyReportsBackup\ReleaseDailyReports\bin\Debug\ReleaseDailyReports.pdb
+D:\Ghaida_All\AIB_LastVersion\IMAL14HELPPING\AIBTaskSechdulars\ReleaseReports\ReleaseDailyReportsBackup\ReleaseDailyReports\obj\Debug\ReleaseDailyReports.csproj.AssemblyReference.cache
+D:\Ghaida_All\AIB_LastVersion\IMAL14HELPPING\AIBTaskSechdulars\ReleaseReports\ReleaseDailyReportsBackup\ReleaseDailyReports\obj\Debug\ReleaseDailyReports.csproj.CoreCompileInputs.cache
+D:\Ghaida_All\AIB_LastVersion\IMAL14HELPPING\AIBTaskSechdulars\ReleaseReports\ReleaseDailyReportsBackup\ReleaseDailyReports\obj\Debug\ReleaseDailyReports.exe
+D:\Ghaida_All\AIB_LastVersion\IMAL14HELPPING\AIBTaskSechdulars\ReleaseReports\ReleaseDailyReportsBackup\ReleaseDailyReports\obj\Debug\ReleaseDailyReports.pdb
